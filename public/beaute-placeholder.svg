@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 700">
+  <rect width="900" height="700" fill="#F3ECE3"/>
+  <circle cx="450" cy="300" r="120" fill="none" stroke="#9A7587" stroke-width="3"/>
+  <circle cx="450" cy="300" r="96" fill="#EFE6DA"/>
+  <text x="450" y="322" text-anchor="middle" font-family="Georgia, serif" font-size="72" fill="#221D1A">B</text>
+  <text x="450" y="492" text-anchor="middle" font-family="Georgia, serif" font-size="44" letter-spacing="14" fill="#221D1A">BEAUTÉ</text>
+  <text x="450" y="540" text-anchor="middle" font-family="Tahoma, sans-serif" font-size="22" fill="#8C7A6E">بازار تخصصی زیبایی و مراقبت شخصی</text>
+</svg>
